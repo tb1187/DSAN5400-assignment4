@@ -1,0 +1,8 @@
+name1	name2	relation
+Joe	Joe	identical
+Barack Obama	Barack Obama	identical
+Joe	Mary	disjoint
+Kim	Paul	disjoint
+Barack Obama	Barak Obama	similar
+Jon Smith	Jan Smith	similar
+Gerald Ford	Gerald Ford Jr.	similar

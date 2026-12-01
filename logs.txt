@@ -1,0 +1,15 @@
+2026-12-01 08:28:15,909 INFO matcher.utils.parse_tsv: Started scoring data/annotated-index-test.tsv with ExactMatch
+2026-12-01 08:28:17,257 INFO matcher.utils.parse_tsv: Scored 500000 pairs
+2026-12-01 08:28:17,258 INFO matcher.utils.parse_tsv: Finished scoring data/annotated-index-test.tsv: 500000 pairs
+2026-12-01 08:28:19,205 INFO __main__: exact on test (threshold=0.5000): precision=1.0000 recall=0.1000 f1=0.1818
+2026-12-01 08:55:44,287 INFO matcher.utils.parse_tsv: Started scoring data/annotated-index-train.tsv with JaroWinkler
+2026-12-01 08:55:46,127 INFO matcher.utils.parse_tsv: Scored 500000 pairs
+2026-12-01 08:55:47,720 INFO matcher.utils.parse_tsv: Scored 1000000 pairs
+2026-12-01 08:55:49,552 INFO matcher.utils.parse_tsv: Scored 1500000 pairs
+2026-12-01 08:55:51,347 INFO matcher.utils.parse_tsv: Scored 2000000 pairs
+2026-12-01 08:55:51,348 INFO matcher.utils.parse_tsv: Finished scoring data/annotated-index-train.tsv: 2000000 pairs
+2026-12-01 08:55:53,019 INFO __main__: Best threshold on train: 0.8833 (F-1 0.4186)
+2026-12-01 08:55:53,020 INFO matcher.utils.parse_tsv: Started scoring data/annotated-index-test.tsv with JaroWinkler
+2026-12-01 08:55:54,806 INFO matcher.utils.parse_tsv: Scored 500000 pairs
+2026-12-01 08:55:54,807 INFO matcher.utils.parse_tsv: Finished scoring data/annotated-index-test.tsv: 500000 pairs
+2026-12-01 08:55:56,590 INFO __main__: jarowinkler on test (threshold=0.8833): precision=0.3868 recall=0.2562 f1=0.3083
